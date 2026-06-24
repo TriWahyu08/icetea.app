@@ -1,0 +1,20 @@
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Warna dari desain Figma -->
+    <color name="figma_background">#E2F7E6</color>
+    <color name="figma_primary">#358747</color>
+    <color name="figma_secondary">#C8E6C9</color>
+    <color name="figma_text_dark">#17421C</color>
+    <color name="figma_text_light">#4A7C55</color>
+    <color name="figma_card_bg">#FFFFFF</color>
+    <color name="figma_bottom_nav">#FFFFFF</color>
+    <color name="figma_bottom_nav_active">#358747</color>
+    <color name="figma_bottom_nav_inactive">#A8C4AE</color>
+</resources>

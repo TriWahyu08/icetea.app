@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "827344687938",
+    "project_id": "ice-tea-yaya",
+    "storage_bucket": "ice-tea-yaya.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:827344687938:android:355cbe65d5ae5ac53f6edb",
+        "android_client_info": {
+          "package_name": "com.kelompok5.icetea.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKCrL3u5nrr_eeFBQ8syEHkjjPn6L3Igo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

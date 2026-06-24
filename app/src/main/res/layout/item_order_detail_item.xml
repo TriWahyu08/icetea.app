@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingVertical="12dp">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvItemName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Classic Ice Tea"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:textColor="@color/figma_text_dark" />
+
+        <TextView
+            android:id="@+id/tvItemSize"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Reguler"
+            android:textSize="11sp"
+            android:textColor="@color/figma_text_light" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvItemPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Rp 4.000"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:textColor="@color/figma_primary" />
+
+</LinearLayout>
